@@ -8,87 +8,146 @@
 <meta property="og:title" content="On Stage — Wear the Show">
 <meta property="og:description" content="Merch de musicales: remeras, buzos y totebags. Consultá por WhatsApp.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0f0808">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#0d0707">
+<link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Limelight&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0f0808;--bg2:#1b1010;--red:#c1121f;--ivory:#f6eddc;--mut:#c4b8a6;--gold:#d4a84b;--ln:#3a2626}
+:root{--bg:#0d0707;--bg2:#1a0f0f;--red:#c1121f;--ivory:#f6eddc;--mut:#c4b8a6;--gold:#d4a84b;--ln:#3a2626;--beige:#e4d4ba;--mx:50%;--my:30%}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ivory);font:16px/1.5 "DM Sans",system-ui,sans-serif;text-align:center}
-h1,h2,h3,.logo{font-family:Limelight,Georgia,serif;font-weight:400;margin:0;line-height:1.1}
+body{margin:0;background:var(--bg);color:var(--ivory);font:16px/1.55 "DM Sans",system-ui,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;margin:0;line-height:1.08;letter-spacing:-.01em}
 a{color:inherit}.w{max-width:1000px;margin:auto;padding:0 16px}.sr{position:absolute;left:-9999px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-header{position:sticky;top:0;z-index:30;background:rgba(15,8,8,.94);border-bottom:1px solid var(--ln)}
-header .w{display:flex;align-items:center;justify-content:space-between;height:54px}
-.logo{font-size:20px;text-decoration:none;letter-spacing:.04em}.logo b{color:var(--red);font-weight:400}
-nav{display:flex;gap:16px;font-size:14px}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ivory)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:99px;padding:13px 24px;font:700 15px "DM Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:#fff}
-.btn.o{background:none;border:2px solid var(--ivory)}
-.btn.wa{background:linear-gradient(135deg,#2bd46b,#128c4a);box-shadow:0 6px 18px rgba(18,140,74,.4);transition:transform .15s}
-.btn.wa:hover{transform:translateY(-2px)}.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
-/* Hero con telón */
-.hero{position:relative;min-height:80svh;display:grid;place-items:center;overflow:hidden;padding:70px 0 50px;background:radial-gradient(70% 55% at 50% 0,rgba(255,214,140,.38),transparent 70%),#140a0a}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;z-index:100;background:linear-gradient(90deg,var(--red),var(--gold))}
+header{position:sticky;top:0;z-index:50;background:rgba(13,7,7,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.lg img{height:44px;display:block}
+nav{display:flex;gap:18px;font-size:14px;font-weight:600}nav a{text-decoration:none;color:var(--mut);position:relative}
+nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--red);transition:width .25s}nav a:hover:after{width:100%}nav a:hover{color:var(--ivory)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:99px;padding:14px 26px;font:700 15px "DM Sans",sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:#fff;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(193,18,31,.45)}
+.btn.o{background:none;border:2px solid var(--ivory);box-shadow:none}.btn.o:hover{background:var(--ivory);color:var(--bg)}
+.btn.wa{background:linear-gradient(135deg,#25d366,#0f9d4b);box-shadow:0 8px 20px rgba(37,211,102,.3)}
+.btn.wa:hover{box-shadow:0 12px 28px rgba(37,211,102,.5)}
+.btn.wa:after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sh 3.2s infinite}
+@keyframes sh{0%,55%{left:-70%}100%{left:130%}}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+/* Hero + telón */
+.hero{position:relative;min-height:calc(100svh - 60px);display:grid;place-items:center;overflow:hidden;padding:40px 0;background:radial-gradient(520px circle at var(--mx) var(--my),rgba(255,214,140,.32),transparent 70%),radial-gradient(90% 60% at 50% 0,rgba(193,18,31,.25),transparent 70%),#100808}
 .stage{position:relative;z-index:1;padding:0 16px}
-.k{letter-spacing:.35em;color:var(--gold);font-size:13px;margin:0 0 8px}
-.hero h1{font-size:clamp(58px,17vw,150px);letter-spacing:.02em;text-shadow:0 0 30px rgba(255,200,120,.45);animation:pop 1s ease 2.4s both}
-.hero h1 span{display:block;color:var(--red);font-size:.55em;text-shadow:0 0 24px rgba(193,18,31,.7)}
-.tag{font-size:18px;letter-spacing:.2em;text-transform:uppercase;margin:14px 0 8px}
-.l{max-width:480px;margin:0 auto 22px;color:var(--mut)}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.cur{position:absolute;top:0;bottom:0;width:52%;z-index:2;pointer-events:none;
-background:linear-gradient(90deg,rgba(0,0,0,.45),transparent 30%,rgba(0,0,0,.35) 100%),repeating-linear-gradient(90deg,#7a0b12 0 20px,#b3121c 20px 42px,#8a0d15 42px 60px)}
+.stage .logo{width:min(80vw,440px);filter:drop-shadow(0 0 28px rgba(193,18,31,.55));animation:pop 1.2s ease 2.2s both,fl 5s ease-in-out 3.4s infinite}
+.tag{font-size:17px;letter-spacing:.3em;text-transform:uppercase;margin:6px 0 6px;color:var(--gold);animation:pop 1s ease 2.6s both}
+.l{max-width:470px;margin:0 auto 22px;color:var(--mut);animation:pop 1s ease 2.8s both}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:pop 1s ease 3s both}
+.cur{position:absolute;top:0;bottom:0;width:52%;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 28%,rgba(0,0,0,.4)),repeating-linear-gradient(90deg,#7a0b12 0 18px,#c1121f 18px 40px,#8a0d15 40px 58px)}
 .cur.a{left:0;animation:ol 2.4s cubic-bezier(.7,0,.2,1) .5s forwards}
 .cur.b{right:0;transform:scaleX(-1);animation:or 2.4s cubic-bezier(.7,0,.2,1) .5s forwards}
-.val{position:absolute;top:0;left:0;right:0;height:44px;z-index:3;background:repeating-radial-gradient(circle at 20px 0,#8a0d15 0 22px,#5c070d 22px 24px);border-bottom:3px solid var(--gold);pointer-events:none}
+.val{position:absolute;top:0;left:0;right:0;height:40px;z-index:3;background:repeating-radial-gradient(circle at 20px 0,#8a0d15 0 20px,#5c070d 20px 22px);border-bottom:3px solid var(--gold);pointer-events:none}
+.sp{position:absolute;z-index:1;width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 3px rgba(212,168,75,.7);opacity:0;animation:tw 4s infinite}
 @keyframes ol{to{transform:translateX(-84%)}}@keyframes or{to{transform:scaleX(-1) translateX(-84%)}}
-@keyframes pop{from{opacity:.3;filter:blur(6px)}to{opacity:1;filter:none}}
-section{padding:44px 0}h2{font-size:clamp(28px,6vw,42px);margin-bottom:8px}.sub{color:var(--mut);margin:0 auto 18px;max-width:560px}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes fl{50%{transform:translateY(-8px)}}@keyframes tw{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.2)}}
+/* Marquee */
+.mq{overflow:hidden;background:var(--red);padding:12px 0;border-block:2px solid var(--gold)}
+.mq div{display:flex;width:max-content;animation:mq 40s linear infinite;font:800 18px "Bricolage Grotesque";letter-spacing:.04em;white-space:nowrap}
+.mq span{padding:0 18px}.mq span:after{content:"✦";margin-left:36px;color:var(--gold)}.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:54px 0}h2{font-size:clamp(30px,6vw,46px);margin-bottom:8px}.sub{color:var(--mut);margin:0 auto 20px;max-width:560px}
+/* Qué es (beige como el Instagram) */
+.bg{background:var(--beige);color:#2a1514}.bg h2{color:#b5161e}.bg .sub,.bg p{color:#4a3430}
+.two{display:grid;gap:30px;align-items:center}@media(min-width:800px){.two{grid-template-columns:1fr 1fr;text-align:left}}
+.mask{width:96px;animation:wb 4s ease-in-out infinite;transform-origin:50% 90%}@keyframes wb{50%{transform:rotate(-8deg)}}
+.pill{display:inline-block;border:2px solid #b5161e;color:#b5161e;border-radius:99px;padding:7px 16px;font-weight:700;font-size:14px;margin:4px 3px}
+.stats{display:flex;gap:10px;justify-content:center;margin:16px 0}@media(min-width:800px){.stats{justify-content:flex-start}}
+.stats b{display:block;font:800 34px "Bricolage Grotesque";color:#b5161e}.stats div{flex:1;max-width:120px;font-size:13px}
+.pol{background:#fff;padding:10px 10px 38px;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(3deg);max-width:340px;margin:auto;transition:transform .4s;position:relative}
+.pol:hover{transform:rotate(0) scale(1.03)}.pol img{width:100%;display:block;border-radius:3px}.pol small{position:absolute;bottom:10px;left:0;right:0;color:#4a3430;font-weight:600}
+/* Video destacado */
+.fv{display:grid;gap:24px;align-items:center}@media(min-width:800px){.fv{grid-template-columns:auto 1fr;gap:50px;text-align:left}}
+.ph9{position:relative;aspect-ratio:9/16;background:#000;border-radius:22px;overflow:hidden;border:3px solid var(--ln);box-shadow:0 16px 40px rgba(0,0,0,.6)}
+.ph9 video,.ph9 img{width:100%;height:100%;object-fit:cover;display:block}
+.fv .ph9{width:min(70vw,290px);margin:auto}
+.snd{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(4px)}
+.fv h2 em{font-style:normal;color:var(--red)}
+/* Catálogo */
+.tools{position:sticky;top:60px;z-index:20;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--ln)}
 input,select,textarea{width:100%;background:var(--bg2);color:var(--ivory);border:1px solid var(--ln);border-radius:12px;padding:12px;font:16px "DM Sans",sans-serif}
-.tools{position:sticky;top:54px;z-index:20;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--ln)}
 .row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 170px}
 .chips{display:flex;gap:8px;margin-top:10px;justify-content:center;flex-wrap:wrap}
-.chip{border:1px solid var(--ln);background:var(--bg2);color:var(--ivory);border-radius:99px;padding:8px 16px;font:600 14px "DM Sans";cursor:pointer}
+.chip{border:1px solid var(--ln);background:var(--bg2);color:var(--ivory);border-radius:99px;padding:8px 16px;font:600 14px "DM Sans";cursor:pointer;transition:.2s}
 .chip[aria-pressed=true]{background:var(--ivory);color:var(--bg)}
 .cnt{color:var(--mut);font-size:14px;margin:14px 0}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:var(--bg2);border:1px solid var(--ln);border-radius:14px;overflow:hidden;color:inherit;font:inherit;padding:0;cursor:pointer;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:var(--gold)}
-.ph{aspect-ratio:4/3;display:grid;place-items:center;position:relative;background:linear-gradient(150deg,#7a0b12,#1b0b0b);font:20px/1.1 Limelight,serif;padding:10px;color:var(--ivory)}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:14px;overflow:hidden;color:inherit;font:inherit;padding:0;cursor:pointer;transition:transform .15s,border-color .2s;transform-style:preserve-3d;animation:ci .5s both}
+@keyframes ci{from{opacity:0;transform:translateY(14px)}}
+.card:hover{border-color:var(--gold)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;position:relative;background:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 14px,transparent 14px 30px),linear-gradient(150deg,#8a0d15,#1b0b0b);font:800 20px/1.1 "Bricolage Grotesque",sans-serif;padding:10px;color:var(--ivory)}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.cb{padding:10px 8px 14px;display:grid;gap:2px}.cb small{color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.cb strong{font-size:15px}.cb b{font-size:17px;margin-top:4px}
+.cb{padding:10px 8px 14px;display:grid;gap:2px}.cb small{color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.cb strong{font-size:15px}.cb b{font-size:17px;margin-top:4px}
 .more{margin:22px 0 0}.empty{padding:36px 0}.empty .btn{margin-top:12px}
 dialog{width:min(480px,94vw);background:var(--bg2);color:var(--ivory);border:1px solid var(--ln);border-radius:18px;padding:0;text-align:center}
-dialog::backdrop{background:rgba(0,0,0,.78)}.dc{padding:18px;display:grid;gap:12px}
+dialog::backdrop{background:rgba(0,0,0,.78)}dialog[open]{animation:ci .3s}.dc{padding:18px;display:grid;gap:12px}
 .x{position:absolute;right:10px;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer}
 label{font-size:14px;color:var(--mut);display:grid;gap:5px;text-align:left}
 .box{background:var(--bg2);border:1px solid var(--ln);border-radius:16px;padding:18px;max-width:520px;margin:auto;display:grid;gap:12px}
 .est{border:1px dashed var(--gold);border-radius:12px;padding:12px}
 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}th,td{padding:7px;border-bottom:1px solid var(--ln)}th{color:var(--gold);font-size:12px;text-transform:uppercase}
 details{border-bottom:1px solid var(--ln);padding:12px 0;max-width:620px;margin:auto}summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin:8px 0 0}
-.works{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 12px}
+.promo{background:var(--red);border-radius:14px;padding:14px;margin:0 auto 18px;max-width:520px}
+/* Ustedes + trabajos */
+.us,.works{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 16px 14px}
+.us .ph9{flex:0 0 min(62vw,230px);scroll-snap-align:center;margin:0 auto;transition:transform .3s}.us .ph9:hover{transform:translateY(-6px) rotate(-1deg)}
 .wk{flex:0 0 78%;max-width:300px;scroll-snap-align:center;background:var(--bg2);border:1px solid var(--ln);border-radius:14px;padding:16px;margin:0 auto}
 .wk h3{font-size:20px;margin-bottom:6px}.wk p{color:var(--mut);font-size:14px;margin:0 0 8px}.wk a{color:var(--gold);font-size:14px;margin:0 6px}
-.promo{background:var(--red);border-radius:14px;padding:14px;margin:0 auto 18px;max-width:520px}
-footer{background:linear-gradient(#150b0b,#0a0505);border-top:3px solid var(--red);padding:40px 0 90px}
-footer .logo{font-size:30px}footer p{color:var(--mut);margin:8px 0}
-.fl{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}.fl a.t{color:var(--mut);font-size:14px}
-.fab{position:fixed;right:14px;bottom:14px;z-index:40;width:58px;height:58px;border-radius:50%;padding:0;animation:pl 2.5s infinite}
-.fab svg{width:30px;height:30px}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(43,212,107,.6)}70%,100%{box-shadow:0 0 0 16px transparent}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cur.a{transform:translateX(-84%)}.cur.b{transform:scaleX(-1) translateX(-84%)}html{scroll-behavior:auto}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+/* Pie */
+footer{position:relative;background:linear-gradient(#150b0b,#080404);padding:70px 0 30px;margin-top:30px}
+footer:before{content:"";position:absolute;top:-1px;left:0;right:0;height:26px;background:radial-gradient(circle at 18px 0,var(--red) 0 17px,transparent 18px) 0 0/36px 26px repeat-x}
+.fg{display:grid;gap:26px}@media(min-width:760px){.fg{grid-template-columns:1.2fr 1fr 1fr 1fr}.fg>div{text-align:left}.fg>div:first-child{text-align:center}}
+footer .lg img{height:90px;margin:auto}footer h3{font-size:15px;color:var(--gold);margin-bottom:10px;letter-spacing:.08em;text-transform:uppercase}
+footer a.t{display:block;color:var(--mut);text-decoration:none;padding:3px 0;font-size:15px;transition:.2s}footer a.t:hover{color:var(--ivory);transform:translateX(4px)}
+footer p{color:var(--mut);margin:8px 0;font-size:14px}.fb{border-top:1px solid var(--ln);margin-top:30px;padding-top:18px;font-size:13px;color:var(--mut)}
+.fb b{color:var(--ivory)}
+/* Flotantes */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;padding:0;animation:rp 2.4s infinite}
+.fab svg{width:32px;height:32px;animation:wg 5s infinite}.fab:after{display:none}
+@keyframes rp{0%{box-shadow:0 0 0 0 rgba(37,211,102,.65)}70%,100%{box-shadow:0 0 0 20px transparent}}
+@keyframes wg{0%,86%,100%{transform:none}90%{transform:rotate(-14deg)}94%{transform:rotate(12deg)}}
+.fl{position:fixed;right:84px;bottom:28px;z-index:60;background:#fff;color:#1a1a1a;font-weight:700;font-size:13px;padding:8px 12px;border-radius:12px;animation:pop .6s 5s both;pointer-events:none}
+.up{position:fixed;right:20px;bottom:90px;z-index:60;width:52px;height:52px;border:0;border-radius:50%;background:var(--bg2);color:var(--ivory);cursor:pointer;display:grid;place-items:center;opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:.35s;box-shadow:0 6px 18px #000a}
+.up.on{opacity:1;transform:none;pointer-events:auto}.up svg.r{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.up circle{fill:none;stroke-width:3}.up .bgc{stroke:var(--ln)}.up .pc{stroke:var(--gold);stroke-dasharray:151;stroke-dashoffset:151;stroke-linecap:round}
+.up .ar{width:20px;height:20px;animation:bn 1.6s ease-in-out infinite}.up:hover .ar{animation-duration:.6s}@keyframes bn{50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cur.a{transform:translateX(-84%)}.cur.b{transform:scaleX(-1) translateX(-84%)}.rv{opacity:1;transform:none}html{scroll-behavior:auto}.stage *,.stage{opacity:1}}
 </style>
 </head>
 <body>
+<div id="bar"></div>
 <a class="sr" href="#catalogo">Ir al catálogo</a>
-<header><div class="w"><a class="logo" href="#top">ON <b>STAGE</b></a>
-<nav aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#personalizados">Personalizados</a><a href="#contacto">Contacto</a></nav></div></header>
+<header><div class="w"><a class="lg" href="#top" aria-label="On Stage, inicio"><img src="assets/logo.png" alt="On Stage"></a>
+<nav aria-label="Principal"><a href="#queesonstage">Quiénes somos</a><a href="#catalogo">Catálogo</a><a href="#personalizados">Personalizados</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="top">
-<div class="hero"><div class="cur a"></div><div class="cur b"></div><div class="val"></div>
-<div class="stage"><p class="k">5, 6, 7, 8…</p><h1>ON<span>STAGE</span></h1>
+<div class="hero" id="hero"><div class="cur a"></div><div class="cur b"></div><div class="val"></div>
+<div class="stage"><img class="logo" src="assets/logo.png" alt="On Stage">
 <p class="tag">Wear the Show</p>
-<p class="l">Remeras, buzos y totebags de tus musicales favoritos. Y merch personalizado para elencos, talleres y producciones.</p>
+<p class="l">Merch de tus musicales favoritos: remeras, buzos y totebags. Y personalizados para elencos, talleres y producciones.</p>
 <div class="cta"><a class="btn" href="#catalogo">Ver catálogo</a><a class="btn o" href="#personalizados">Pedir un personalizado</a></div></div></div>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
-<section id="catalogo" style="padding-bottom:0"><div class="w"><h2>Buscá tu musical</h2><p class="sub">Elegí tu diseño y consultá por WhatsApp. Envíos a todo el país.</p></div>
+<section class="bg" id="queesonstage"><div class="w two">
+<div class="rv"><img class="mask" src="assets/mascaras.png" alt="" width="96"><h2>Qué es On Stage</h2>
+<p>Merch hecho por fans de los musicales, para fans de los musicales. Remeras, buzos y totebags con diseños de tus obras favoritas, y personalizados para elencos, talleres y producciones. Lo crearon Angy y su mamá, Cecilia.</p>
+<div><span class="pill">Merch de musicales</span><span class="pill">Tu diseño</span><span class="pill">Pedidos por cantidad</span><span class="pill">Envíos a todo el país</span></div>
+<div class="stats"><div><b data-n="0" id="n1">0</b>diseños</div><div><b id="n2">0</b>musicales</div><div><b>3</b>categorías</div></div></div>
+<div class="rv"><div class="pol"><img src="assets/angy.jpg" alt="Angy, creadora de On Stage, mostrando remeras y totebags en el stand" loading="lazy"><small>Angy, creadora de On Stage</small></div></div></div></section>
+
+<section><div class="w fv">
+<div class="ph9 rv"><video id="fv" src="assets/v8.mp4" poster="assets/v8.jpg" muted loop playsinline preload="none"></video><button class="snd" data-snd="fv" aria-label="Activar sonido">🔇</button></div>
+<div class="rv"><h2>Ellos disfrutaron las tote. <em>¿Y vos? ¿Qué esperás?</em></h2><p class="sub" style="margin-left:0">Elegí tu musical, tu diseño y consultá por WhatsApp. Envíos a todo el país.</p><a class="btn" href="#catalogo">Ver catálogo</a></div></div></section>
+
+<section id="catalogo" style="padding:30px 0 0"><div class="w"><h2>Buscá tu musical</h2><p class="sub">Elegí tu diseño y consultá por WhatsApp con el producto ya escrito.</p></div>
 <div class="tools"><div class="w"><div class="row">
 <label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Buscá musical, producto o variante" autocomplete="off">
 <label class="sr" for="col">Musical</label><select id="col"></select></div>
@@ -108,22 +167,27 @@ footer .logo{font-size:30px}footer p{color:var(--mut);margin:8px 0}
 <a class="btn wa" id="cw" target="_blank" rel="noopener"></a>
 <details><summary>Ver tabla de precios por cantidad</summary><div id="tiers"></div></details></form></div></section>
 
-<section style="padding-top:0"><div class="w"><h2>Ya salimos a escena</h2><p class="sub">Merch en obras y eventos reales.</p></div><div class="works" id="works"></div></section>
+<section style="padding-top:20px"><div class="w"><h2>Ustedes con su merch</h2><p class="sub">Historias reales de quienes ya se llevaron el suyo. Tocá para escuchar.</p></div><div class="us" id="us"></div></section>
 
-<section style="padding-top:0"><div class="w"><h2>Dudas</h2>
+<section style="padding-top:20px"><div class="w"><h2>Ya salimos a escena</h2><p class="sub">Merch en obras y eventos reales.</p></div><div class="works" id="works"></div></section>
+
+<section style="padding-top:20px"><div class="w"><h2>Dudas</h2>
 <details><summary>¿Cómo pido?</summary><p>Elegí el producto, tocá «Consultar por WhatsApp» y el chat se abre con tu consulta lista. El pedido y el pago se coordinan con On Stage.</p></details>
 <details><summary>¿Talles y colores?</summary><p>Remeras entalladas u oversize. Buzos en negro, gris, bordó, azul marino y marrón. Talles y stock: consultá por WhatsApp.</p></details>
 <details><summary>¿Envían a todo el país?</summary><p>Sí. Costo y plazo: consultá por WhatsApp.</p></details>
 <details><summary>¿Mando mi propio diseño?</summary><p>Sí. Armá la cotización arriba y adjuntás el diseño en el chat.</p></details></div></section>
 </main>
 
-<footer id="contacto"><div class="w"><a class="logo" href="#top">ON <b>STAGE</b></a>
-<p>Wear the Show · 5, 6, 7, 8…</p>
-<div class="fl"><a class="btn wa" data-l="wa" target="_blank" rel="noopener"></a><a class="btn o" data-l="ig" target="_blank" rel="noopener">Instagram</a><a class="btn o" data-l="promos" target="_blank" rel="noopener">Canal de promos</a></div>
-<p>WhatsApp <span id="ph"></span></p>
-<p><a class="t" data-l="pdf" target="_blank" rel="noopener">Catálogo completo (PDF)</a> · <a class="t" data-l="taplink" target="_blank" rel="noopener">Taplink</a></p>
-<p style="font-size:13px">Maqueta por Paginaz</p></div></footer>
+<footer id="contacto"><div class="w"><div class="fg">
+<div><a class="lg" href="#top"><img src="assets/logo.png" alt="On Stage"></a><p>Wear the Show · 5, 6, 7, 8…</p></div>
+<div><h3>Navegá</h3><a class="t" href="#queesonstage">Quiénes somos</a><a class="t" href="#catalogo">Catálogo</a><a class="t" href="#personalizados">Personalizados</a></div>
+<div><h3>Seguinos</h3><a class="t" data-l="ig" target="_blank" rel="noopener">Instagram @onstage0</a><a class="t" data-l="promos" target="_blank" rel="noopener">Canal de promos</a><a class="t" data-l="taplink" target="_blank" rel="noopener">Taplink</a></div>
+<div><h3>Pedidos</h3><p>WhatsApp <span id="ph"></span></p><a class="btn wa" data-l="wa" target="_blank" rel="noopener"></a><a class="t" style="margin-top:8px" data-l="pdf" target="_blank" rel="noopener">Catálogo completo (PDF)</a></div></div>
+<div class="fb">© On Stage · Envíos a todo el país<br>Maqueta creada por <b>Diego Zarrelli</b> · Paginaz</div></div></footer>
+
+<span class="fl" id="fl">¿Consultás?</span>
 <a class="btn wa fab" data-l="wa" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"></a>
+<button class="up" id="up" aria-label="Volver arriba"><svg class="r" viewBox="0 0 52 52"><circle class="bgc" cx="26" cy="26" r="24"/><circle class="pc" id="pc" cx="26" cy="26" r="24"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <dialog id="dlg" aria-label="Ficha de producto"><button class="x" id="dx" aria-label="Cerrar">✕</button><div id="dbody"></div></dialog>
 
 <script>
@@ -175,13 +239,14 @@ const WORKS=[
 {t:"Taller de Montaje",d:"Trabajos al final del catálogo oficial.",l:[CONFIG.pdf]},
 {t:"El lanzamiento",d:"Angy presenta On Stage junto a su socia, Cecilia Mirón.",l:["https://www.instagram.com/onstage0/p/DdP75RlAroi/"]}];
 
+
 /* ===== CÓDIGO ===== */
 const $=s=>document.querySelector(s),fmt=n=>"$"+n.toLocaleString("es-AR");
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const wa=t=>`https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(t)}`;
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;");
-const WI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.1-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.200 1.600 1.900 1.100 1 2 1.300 2.300 1.400.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg>';
+const WI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>';
 const P=[];for(const[c,list]of Object.entries(CATALOG))for(const e of list){const t=e[0],name=e.slice(2),m=name.match(/\b(negra|bordó|blanca)\b/i);
  P.push({id:slug(name),name,type:t,col:c,price:TYPES[t].price,hay:norm([name,c,TYPES[t].plural,ALIASES[c]||"",m?m[1]:""].join(" "))})}
 const PAGE=12;let st={q:"",cat:"",col:"",n:PAGE};
@@ -227,6 +292,33 @@ document.querySelectorAll("[data-l]").forEach(a=>a.href=H[a.dataset.l]);
 document.querySelectorAll(".btn.wa").forEach(a=>{if(!a.id&&!a.closest("dialog")&&!a.textContent.trim())a.innerHTML=a.classList.contains("fab")?WI:WI+" WhatsApp"});
 $("#cw").innerHTML=WI+" Pedir cotización por WhatsApp";
 render();
+
+/* ===== EXTRAS: efectos ===== */
+const USTEDES=[4,3,7,2,6,1,5];
+$("#us").innerHTML=USTEDES.map(n=>`<div class="ph9"><video src="assets/v${n}.mp4" poster="assets/v${n}.jpg" muted loop playsinline preload="none" data-auto></video><button class="snd" data-snd aria-label="Activar sonido">🔇</button></div>`).join("")+`<div class="ph9"><img src="assets/ustedes-story.jpg" alt="Historia de una clienta con la totebag de Heathers: las totes más lindas" loading="lazy"></div>`;
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* Videos: se reproducen al verse; tocar activa el sonido */
+const vio=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(reduce)return;if(x.isIntersecting&&x.intersectionRatio>.6)v.play().catch(()=>{});else v.pause()}),{threshold:[.6]});
+document.querySelectorAll("video").forEach(v=>vio.observe(v));
+document.body.addEventListener("click",e=>{const b=e.target.closest(".snd");if(!b)return;const v=b.parentNode.querySelector("video");v.muted=!v.muted;b.textContent=v.muted?"🔇":"🔊";if(!v.muted){document.querySelectorAll("video").forEach(o=>{if(o!==v){o.muted=true;o.parentNode.querySelector(".snd").textContent="🔇"}});v.play().catch(()=>{})}});
+/* Cinta de musicales + contadores */
+const names=Object.keys(CATALOG);$("#mq").innerHTML=[...names,...names].map(n=>`<span>${n}</span>`).join("");
+const cnt=(el,to)=>{if(reduce){el.textContent=to;return}let s=null;const f=t=>{s=s||t;const p=Math.min((t-s)/1200,1);el.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+let counted=false;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!counted){counted=true;cnt($("#n1"),P.length);cnt($("#n2"),names.length)}}).observe($("#queesonstage"));
+/* Aparición al scrollear */
+const rio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");rio.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach((n,i)=>{n.style.transitionDelay=(i%3)*90+"ms";rio.observe(n)});
+/* Brillos del telón + foco que sigue el mouse */
+const hero=$("#hero");for(let i=0;i<14;i++){const s=document.createElement("i");s.className="sp";s.style.cssText=`left:${Math.random()*100}%;top:${10+Math.random()*80}%;animation-delay:${2.4+Math.random()*4}s;animation-duration:${3+Math.random()*3}s`;hero.appendChild(s)}
+hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect();hero.style.setProperty("--mx",(e.clientX-r.left)+"px");hero.style.setProperty("--my",(e.clientY-r.top)+"px")});
+/* Tilt 3D en tarjetas */
+if(matchMedia("(hover:hover)").matches&&!reduce){const g=$("#grid");g.addEventListener("pointermove",e=>{const c=e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(600px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-3px)`});g.addEventListener("pointerout",e=>{const c=e.target.closest(".card");if(c)c.style.transform=""})}
+/* Barra de progreso + botón de subir con anillo */
+const up=$("#up"),pc=$("#pc");
+const onS=()=>{const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$("#bar").style.width=p*100+"%";pc.style.strokeDashoffset=151*(1-p);up.classList.toggle("on",h.scrollTop>600)};
+addEventListener("scroll",onS,{passive:true});onS();
+up.onclick=()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+setTimeout(()=>$("#fl")&&($("#fl").style.display="none"),14000);
 </script>
 </body>
 </html>
