@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On Stage — Wear the Show | Indumentaria y merch de teatro musical</title>
+<meta name="description" content="Remeras, buzos y totebags de musicales. Buscá tu musical, elegí tu diseño y consultá por WhatsApp. Personalizados y pedidos por cantidad. Envíos a todo el país.">
+<meta property="og:title" content="On Stage — Wear the Show">
+<meta property="og:description" content="Merch de musicales: remeras, buzos y totebags. Consultá por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/og.jpg">
+<meta name="theme-color" content="#120c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120c0b;--bg2:#1d1311;--red:#b3161f;--ivory:#f4ecdc;--mut:#c9bfae;--gold:#c9a24a;--ln:#3a2a26;--r:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ivory);font:16px/1.55 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}.w{max-width:1100px;margin:auto;padding:0 18px}
+.sr{position:absolute;left:-9999px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:rgba(18,12,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.logo{font-family:"Abril Fatface",serif;font-size:22px;text-decoration:none;color:var(--ivory)}.logo b{color:var(--red)}
+nav{display:flex;gap:14px;font-size:14px;overflow-x:auto}nav a{text-decoration:none;color:var(--mut);white-space:nowrap}nav a:hover{color:var(--ivory)}
+.btn{display:inline-block;border:0;border-radius:99px;padding:13px 22px;font:700 15px Inter,sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:#fff;text-align:center}
+.btn.o{background:transparent;border:2px solid var(--ivory);color:var(--ivory)}.btn.wa{background:#1fa855}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;padding:90px 0 48px;overflow:hidden;
+background:linear-gradient(180deg,rgba(18,12,11,.2),var(--bg) 92%),url(images/hero.jpg) center/cover,
+repeating-linear-gradient(90deg,#7d0f16 0 34px,#9c1520 34px 70px)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0,rgba(255,225,160,.35),transparent 70%);animation:glow 6s ease-in-out infinite alternate}
+@keyframes glow{to{opacity:.5}}
+.hero .w{position:relative}.hero p.k{letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-size:13px;margin:0 0 10px}
+.hero h1{font-size:clamp(54px,15vw,130px)}.hero h1 span{color:var(--red);display:block;font-size:.5em}
+.hero p.l{max-width:520px;font-size:18px;margin:16px 0 24px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:56px 0}h2{font-size:clamp(32px,7vw,52px);margin-bottom:8px}.sub{color:var(--mut);margin:0 0 22px;max-width:620px}
+.tools{position:sticky;top:56px;z-index:10;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--ln)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input,select,textarea{width:100%;background:var(--bg2);color:var(--ivory);border:1px solid var(--ln);border-radius:12px;padding:13px;font:16px Inter,sans-serif}
+.row>*{flex:1 1 180px}.chips{display:flex;gap:8px;margin-top:10px;overflow-x:auto}
+.chip{flex:none;border:1px solid var(--ln);background:var(--bg2);color:var(--ivory);border-radius:99px;padding:9px 16px;font:600 14px Inter;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ivory);color:var(--bg)}
+.cnt{color:var(--mut);font-size:14px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-align:left;color:inherit;font:inherit;padding:0;cursor:pointer;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.ph{aspect-ratio:1;background:linear-gradient(160deg,#2a1917,#150d0c);display:grid;place-items:center;position:relative}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph i{font:normal 44px "Abril Fatface",serif;color:#5a2a2a}
+.cb{padding:12px;display:flex;flex-direction:column;gap:3px;flex:1}.cb small{color:var(--gold);letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+.cb strong{font-size:15px}.pr{font-weight:700;margin-top:auto;padding-top:6px}.cb em{font-style:normal;font-size:13px;color:var(--mut)}
+.empty{text-align:center;padding:40px 0}.empty .btn{margin-top:12px}
+dialog{width:min(520px,94vw);background:var(--bg2);color:var(--ivory);border:1px solid var(--ln);border-radius:18px;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.75)}.dc{padding:18px;display:grid;gap:12px}
+.x{position:absolute;right:10px;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer}
+label{font-size:14px;color:var(--mut);display:grid;gap:5px}
+.two{display:grid;gap:18px}@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:14px}th,td{padding:8px;border-bottom:1px solid var(--ln);text-align:left}th{color:var(--gold);font-size:12px;text-transform:uppercase}
+.box{background:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);padding:18px}
+.promo{background:var(--red);border-radius:var(--r);padding:18px;margin-bottom:20px}
+.est{background:var(--bg);border:1px dashed var(--gold);border-radius:12px;padding:12px;font-size:15px}
+.works{display:grid;gap:12px}@media(min-width:760px){.works{grid-template-columns:repeat(3,1fr)}}
+.works a{color:var(--gold);margin-right:12px;font-size:14px}
+details{border-bottom:1px solid var(--ln);padding:14px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--mut);margin:8px 0 0}
+footer{border-top:1px solid var(--ln);padding:34px 0;color:var(--mut);font-size:14px}
+.fab{position:fixed;right:14px;bottom:14px;z-index:15;box-shadow:0 6px 20px #0008}
+.rv{opacity:0;transform:translateY(16px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="sr" href="#catalogo">Ir al catálogo</a>
+<header><div class="w"><a class="logo" href="#top">ON <b>STAGE</b></a>
+<nav aria-label="Principal"><a href="#catalogo">Catálogo</a><a href="#personalizados">Personalizados</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="w">
+<p class="k">5, 6, 7, 8…</p>
+<h1>ON<span>STAGE</span></h1>
+<p class="l"><b>Wear the Show.</b> Remeras, buzos y totebags inspirados en tus musicales favoritos, y merch personalizado para elencos, talleres y producciones.</p>
+<div class="cta"><a class="btn" href="#catalogo">Ver catálogo</a><a class="btn o" href="#personalizados">Pedir un personalizado</a></div>
+</div></div>
+
+<section id="catalogo"><div class="w">
+<h2>Buscá tu musical</h2><p class="sub">Elegí tu diseño, mirá el precio y consultá por WhatsApp con el producto ya escrito. Envíos a todo el país.</p>
+</div>
+<div class="tools"><div class="w">
+<div class="row">
+<label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Buscá musical, producto o variante (ej: Hamilton)" autocomplete="off">
+<label class="sr" for="col">Musical</label><select id="col"></select></div>
+<div class="chips" id="cats" role="group" aria-label="Categoría"></div></div></div>
+<div class="w"><p class="cnt" id="cnt" aria-live="polite"></p><div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden><p>No encontramos nada con esa búsqueda.</p><button class="btn" id="clr">Limpiar búsqueda y filtros</button></div></div></section>
+
+<section id="personalizados"><div class="w">
+<h2>Personalizados y pedidos por cantidad</h2>
+<p class="sub">Mandanos tu propio diseño para tu elenco, taller, evento o grupo de amigos. Lo adjuntás después, en el chat. También hacemos baby tees, musculosas y puperas: consultá disponibilidad y precio.</p>
+<div id="promo"></div>
+<div class="two"><div><h3 style="font-size:26px;margin-bottom:12px">Precios por unidad</h3><div id="tiers"></div></div>
+<form class="box" id="cf" style="display:grid;gap:12px"><h3 style="font-size:26px">Cotizá por WhatsApp</h3>
+<label>Producto<select id="cp"><option value="T">Totebags</option><option value="R" selected>Remeras</option><option value="B">Buzos</option><option value="X">Baby tees, musculosas o puperas</option></select></label>
+<label>Cantidad<input id="cq" type="number" min="1" value="10" inputmode="numeric"></label>
+<label>Fecha tentativa<input id="cd" placeholder="Ej: 20 de diciembre"></label>
+<label>Contanos tu pedido<textarea id="cn" rows="3" placeholder="Para qué es, colores, cantidad de diseños…"></textarea></label>
+<div class="est" id="est" aria-live="polite"></div>
+<a class="btn wa" id="cw" target="_blank" rel="noopener">Pedir cotización por WhatsApp</a></form></div>
+</div></section>
+
+<section id="trabajos"><div class="w"><h2>Trabajos y eventos</h2><p class="sub">Merch que ya salió a escena. Fotos y publicaciones oficiales.</p><div class="works" id="works"></div></div></section>
+
+<section id="faq"><div class="w"><h2>Preguntas frecuentes</h2><div style="margin-top:14px">
+<details><summary>¿Cómo pido un producto?</summary><p>Elegí el producto en el catálogo, tocá «Consultar por WhatsApp» y se abre el chat con tu consulta escrita. El pedido y el pago se coordinan con On Stage.</p></details>
+<details><summary>¿Cómo mando un diseño propio?</summary><p>Armá la cotización en «Personalizados» y mandanos el diseño por el chat después.</p></details>
+<details><summary>¿Y los talles y colores?</summary><p>Las remeras son entalladas u oversize y los buzos vienen en negro, gris, bordó, azul marino y marrón. Los talles y el stock se confirman por WhatsApp.</p></details>
+<details><summary>¿Hacen envíos?</summary><p>Sí, a todo el país. Costo y plazo: consultá por WhatsApp.</p></details>
+<details><summary>¿Cómo cotizo por cantidad?</summary><p>Con la tabla de precios de arriba tenés una referencia. Si tu cantidad o combinación no figura, pedí cotización por WhatsApp.</p></details>
+</div></div></section>
+</main>
+
+<footer id="contacto"><div class="w">
+<h2 style="color:var(--ivory)">Contacto</h2><p>WhatsApp <span id="ph"></span> · Escribinos para pedidos, consultas y cotizaciones.</p>
+<p><a href="#" data-l="wa">WhatsApp</a> · <a data-l="ig" target="_blank" rel="noopener">Instagram @onstage0</a> · <a data-l="promos" target="_blank" rel="noopener">Canal de promos</a> · <a data-l="taplink" target="_blank" rel="noopener">Taplink</a> · <a data-l="pdf" target="_blank" rel="noopener">Catálogo completo (PDF)</a></p>
+<p>Wear the Show. Maqueta hecha por Paginaz.</p></div></footer>
+<a class="btn wa fab" data-l="wa" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">WhatsApp</a>
+
+<dialog id="dlg" aria-label="Ficha de producto"><button class="x" id="dx" aria-label="Cerrar">✕</button><div id="dbody"></div></dialog>
+
+<script>
+/* ON STAGE — datos centralizados. Editá acá precios, enlaces, promo y productos. */
+const CONFIG = {
+  wa: "5491123912992",
+  phone: "11 2391-2992",
+  ig: "https://www.instagram.com/onstage0/",
+  taplink: "https://onstage.taplink.bio/",
+  promos: "https://chat.whatsapp.com/JOEka3Zxg9sEwgPwkLUR59",
+  pdf: "https://drive.google.com/file/d/1ZZ2XNnrHtDkXNOCBUnl3-zo9x0CvWqwu/view"
+};
+
+/* Promo navideña: poné active:true cuando On Stage confirme vigencia y condiciones. */
+const PROMO = {
+  active: false,
+  title: "Promo navideña",
+  text: "Personalizados a $15.000 c/u desde 5 unidades. Consultá condiciones y vigencia.",
+  link: "https://www.instagram.com/onstage0/reel/DgSzoFmAYb3/"
+};
+
+/* Tipos: T totebag, R remera, B buzo. Precio de catálogo por tipo. */
+const TYPES = {
+  T: { label: "Totebag", plural: "Totebags", price: 12000 },
+  R: { label: "Remera", plural: "Remeras", price: 25000 },
+  B: { label: "Buzo", plural: "Buzos", price: 35000 }
+};
+const FITS = ["Entallada", "Oversize"];
+const HOODIE_COLORS = ["Negro", "Gris", "Bordó", "Azul marino", "Marrón"];
+
+/* Cada musical es una colección; cada línea "Tipo Nombre de ficha" es un registro (74 en total). */
+const CATALOG = {
+  "& Juliet": ["R Remera & Juliet"],
+  "Anastasia": ["T Totebag Anastasia", "R Remera Anastasia negra", "R Remera Anastasia bordó", "B Buzo Anastasia"],
+  "Annie": ["R Remera Annie", "R Remera Annie blanca"],
+  "Beetlejuice": ["B Buzo Beetlejuice"],
+  "Billy": ["R Remera Billy"],
+  "Broadway": ["B Buzo Broadway"],
+  "Cabaret": ["T Totebag Cabaret", "B Buzo Cabaret"],
+  "Chicago": ["T Totebag Chicago", "R Remera Chicago 1", "R Remera Chicago 2", "B Buzo Chicago"],
+  "EPIC": ["T Totebag EPIC"],
+  "Hadestown": ["T Totebag Hadestown", "R Remera Hadestown", "B Buzo Hadestown"],
+  "Hairspray": ["T Totebag Hairspray", "R Remera Hairspray", "R Remera Hairspray blanca", "B Buzo Hairspray"],
+  "Hamilton": ["T Totebag Hamilton", "R Remera Hamilton 1", "R Remera Hamilton bordó", "B Buzo Hamilton"],
+  "Heathers": ["T Totebag Heathers", "R Remera Heathers", "R Remera Heathers blanca", "B Buzo Heather"],
+  "ITH": ["T Totebag ITH"],
+  "Les Misérables": ["T Totebag Les Misérables 1", "T Totebag Les Misérables 2"],
+  "Mamma Mia!": ["T Totebag Mamma Mia!", "R Remera Mamma Mia!", "R Remera Dancing Queen", "B Buzo Mamma Mia!"],
+  "Matilda": ["R Remera Matilda", "R Remera Matilda bordó", "R Remera Matilda blanca"],
+  "Moulin Rouge!": ["T Totebag Moulin Rouge!", "R Remera Molino", "B Buzo Molino"],
+  "Newsies": ["R Remera Newsies", "B Buzo Newsies"],
+  "Noun": ["B Buzo Noun"],
+  "Rent": ["T Totebag Rent", "R Remera Rent", "R Remera Rent blanca", "B Buzo Rent"],
+  "Rocky Horror": ["R Remera Rocky Horror", "R Remera Rocky Horror blanca"],
+  "Six": ["R Remera Six", "B Buzo Six"],
+  "Spring Awakening": ["T Totebag Spring Awakening"],
+  "The Lion King": ["T Totebag The Lion King", "R Remera The Lion King", "R Remera The Lion King bordó"],
+  "Theatre Kid": ["T Totebag Theatre Kid 1", "T Totebag Theatre Kid 2", "R Remera Theatre Kid"],
+  "West Side Story": ["T Totebag West Side Story", "R Remera West Side Story", "R Remera West Side Story bordó", "B Buzo West Side Story"],
+  "Wicked": ["T Totebag Wicked", "R Remera Wicked 1", "R Remera Wicked 2", "R Remera Wicked 2 blanca", "R Remera Wicked 3", "R Remera Wicked 3 blanca", "B Buzo Shiz"]
+};
+
+/* Alias de búsqueda por colección (se buscan sin tildes). */
+const ALIASES = {
+  "Les Misérables": "les mis", "The Lion King": "lion king rey leon",
+  "West Side Story": "west side", "Cabaret": "cabret", "Moulin Rouge!": "molino moulin",
+  "Mamma Mia!": "mama mia dancing queen", "Wicked": "shiz", "Heathers": "heather",
+  "Theatre Kid": "teatro kid", "& Juliet": "and juliet y juliet"
+};
+
+/* Precios por cantidad: [cantidad, catálogo c/u, personalizado c/u] */
+const TIERS = {
+  T: [[1, 12000, 15000], [10, 10000, 13000], [20, 9000, 12000], [50, 7000, 10000]],
+  R: [[1, 25000, 30000], [5, 15000, 25000], [10, 12500, 15000]],
+  B: [[1, 35000, 40000], [5, 30500, 35000], [10, 28500, 30000]]
+};
+
+/* Trabajos y eventos (fotos: images/works/<archivo>). */
+const WORKS = [
+  { t: "Épica: El Musical", d: "Remeras, puperas, musculosas y totebags inspiradas en la obra, en funciones del Auditorio de Belgrano.", links: ["https://www.instagram.com/onstage0/p/DeSvmB0FHvA/", "https://www.instagram.com/onstage0/p/Dexb9FCH1jb/"] },
+  { t: "Musical Club", d: "Marca de merch del evento del 15 de noviembre en Teatro Los Dones y De Peones y Reyes Cafetería. Se viene una segunda edición.", links: ["https://www.instagram.com/la.perlaproducciones/p/DfCmDb0ESrW/", "https://www.instagram.com/onstage0/p/DgN7hNqnyTr/"] },
+  { t: "GEA Musical", d: "Colaboración para presentar la marca y sus productos personalizados.", links: ["https://www.instagram.com/geamusical/p/Dery195lee6/"] },
+  { t: "Taller de Montaje", d: "Trabajos para el taller, al final del catálogo oficial.", links: [CONFIG.pdf] },
+  { t: "El lanzamiento", d: "Angy presenta On Stage junto a su socia, Cecilia Mirón.", links: ["https://www.instagram.com/onstage0/p/DdP75RlAroi/"] }
+];
+</script>
+<script>
+const $=s=>document.querySelector(s),fmt=n=>"$"+n.toLocaleString("es-AR");
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const wa=t=>`https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(t)}`;
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const L=CONFIG;
+/* Productos a partir de CATALOG */
+const P=[];for(const[c,list]of Object.entries(CATALOG))for(const e of list){const t=e[0],name=e.slice(2);
+ const m=name.match(/\b(negra|bordó|blanca)\b/i);
+ P.push({id:slug(name),name,type:t,col:c,price:TYPES[t].price,color:m?m[1]:"",
+  hay:norm([name,c,TYPES[t].plural,ALIASES[c]||"",m?m[1]:""].join(" "))});}
+let st={q:"",cat:"",col:""};
+const cats=[["","Todas"],["T","Totebags"],["R","Remeras"],["B","Buzos"]];
+$("#cats").innerHTML=cats.map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===""}">${v}</button>`).join("");
+$("#col").innerHTML='<option value="">Todos los musicales</option>'+Object.keys(CATALOG).map(c=>`<option>${c}</option>`).join("");
+const esc=s=>s.replace(/&/g,"&amp;").replace(/"/g,"&quot;");
+function render(){
+ const words=norm(st.q).split(/\s+/).filter(Boolean);
+ const r=P.filter(p=>(!st.cat||p.type===st.cat)&&(!st.col||p.col===st.col)&&words.every(w=>p.hay.includes(w)));
+ $("#grid").innerHTML=r.map(p=>`<button class="card" data-id="${p.id}"><div class="ph"><i>${p.col[0]}</i><img src="images/products/${p.id}.jpg" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()"></div><div class="cb"><small>${p.col}</small><strong>${p.name}</strong><em>${TYPES[p.type].label}</em><span class="pr">${fmt(p.price)}</span></div></button>`).join("");
+ $("#cnt").textContent=r.length+(r.length===1?" producto":" productos");
+ $("#empty").hidden=r.length>0;
+ document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===st.cat));
+}
+$("#q").oninput=e=>{st.q=e.target.value;render()};
+$("#col").onchange=e=>{st.col=e.target.value;render()};
+$("#cats").onclick=e=>{const b=e.target.closest(".chip");if(b){st.cat=b.dataset.k;render()}};
+$("#clr").onclick=()=>{st={q:"",cat:"",col:""};$("#q").value="";$("#col").value="";render()};
+/* Ficha */
+$("#grid").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const p=P.find(x=>x.id===c.dataset.id);
+ const opts=p.type==="R"?`<label>Calce<select id="o1">${FITS.map(f=>`<option>${f}</option>`).join("")}</select></label>`
+  :p.type==="B"?`<label>Color<select id="o1">${HOODIE_COLORS.map(f=>`<option>${f}</option>`).join("")}</select></label>`:"";
+ $("#dbody").innerHTML=`<div class="ph" style="aspect-ratio:4/3"><i>${p.col[0]}</i><img src="images/products/${p.id}.jpg" alt="${esc(p.name)}" onerror="this.remove()"></div><div class="dc"><small style="color:var(--gold);letter-spacing:.1em;text-transform:uppercase">${p.col} · ${TYPES[p.type].label}</small><h3 style="font-size:30px">${p.name}</h3><p style="margin:0;font-size:22px;font-weight:700">${fmt(p.price)}</p>${opts}<p style="margin:0;color:var(--mut);font-size:14px">${p.type==="T"?"":"Talles: consultá talles por WhatsApp."} Envíos a todo el país.</p><a class="btn wa" id="dw" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>`;
+ const upd=()=>{const o=$("#o1"),v=o?o.value:"";const sel=!o?"":p.type==="R"?` en calce ${v.toLowerCase()}`:` en color ${v.toLowerCase()}`;
+  $("#dw").href=wa(`Hola, On Stage. Quiero consultar por ${p.type==="B"?"el":"la"} ${p.name[0].toLowerCase()+p.name.slice(1)}${sel} de ${fmt(p.price)}. ¿Qué talles tienen disponibles y cuánto sale el envío?`)};
+ if($("#o1"))$("#o1").onchange=upd;upd();$("#dlg").showModal()};
+$("#dx").onclick=()=>$("#dlg").close();
+$("#dlg").onclick=e=>{if(e.target.id==="dlg")e.target.close()};
+/* Tablas de precios */
+$("#tiers").innerHTML=Object.entries(TIERS).map(([t,rows])=>`<table><caption class="sr">${TYPES[t].plural}</caption><tr><th>${TYPES[t].plural}</th><th>Catálogo</th><th>Personalizado</th></tr>${rows.map(r=>`<tr><td>${r[0]} u.</td><td>${fmt(r[1])}</td><td>${fmt(r[2])}</td></tr>`).join("")}</table>`).join("")+"<p class='sub' style='font-size:13px'>Precios en ARS por unidad.</p>";
+/* Cotizador */
+const plural={T:"totebags personalizadas",R:"remeras personalizadas",B:"buzos personalizados",X:"prendas personalizadas (baby tees, musculosas o puperas)"};
+function quote(){const t=$("#cp").value,q=+$("#cq").value||1,d=$("#cd").value.trim()||"____",n=$("#cn").value.trim();let e;
+ if(t==="X")e="Baby tees, musculosas y puperas: consultá disponibilidad y precio.";
+ else{const r=TIERS[t].find(x=>x[0]===q);e=r?`Referencia: ${q} × ${fmt(r[2])} = <b>${fmt(q*r[2])}</b> personalizadas (catálogo: ${fmt(r[1])} c/u).`:"Esa cantidad no tiene una tarifa publicada: pedí cotización por WhatsApp.";}
+ $("#est").innerHTML=e;
+ $("#cw").href=wa(`Hola, On Stage. Quiero cotizar ${q} ${plural[t]}${n?" ("+n+")":""}. La fecha en la que las necesitamos es ${d}. Tengo el diseño para mandarles por acá. ¿Me pasan las opciones?`)}
+["cp","cq","cd","cn"].forEach(i=>$("#"+i).oninput=quote);quote();
+/* Promo */
+if(PROMO.active)$("#promo").innerHTML=`<div class="promo"><b>${PROMO.title}</b><br>${PROMO.text} <a href="${PROMO.link}" target="_blank" rel="noopener">Ver publicación</a></div>`;
+/* Trabajos */
+$("#works").innerHTML=WORKS.map(w=>`<div class="box rv"><h3 style="font-size:24px;margin-bottom:8px">${w.t}</h3><p style="color:var(--mut);margin:0 0 10px">${w.d}</p>${w.links.map((l,i)=>`<a href="${l}" target="_blank" rel="noopener">Ver publicación${w.links.length>1?" "+(i+1):""}</a>`).join("")}</div>`).join("");
+/* Enlaces */
+$("#ph").textContent=L.phone;
+const hrefs={wa:wa("Hola, On Stage. Quiero hacer una consulta."),ig:L.ig,promos:L.promos,taplink:L.taplink,pdf:L.pdf};
+document.querySelectorAll("[data-l]").forEach(a=>{a.href=hrefs[a.dataset.l];if(a.dataset.l==="wa")a.target="_blank"});
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")));document.querySelectorAll(".rv").forEach(n=>io.observe(n));render();
+</script>
+</body>
+</html>
