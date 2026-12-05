@@ -79,33 +79,6 @@ section{padding:54px 0}h2{font-size:clamp(30px,6vw,46px);margin-bottom:8px}.sub{
 .tp div{display:flex;width:max-content;animation:mq 45s linear infinite;font:700 15px Poppins,sans-serif;letter-spacing:.06em;white-space:nowrap}
 .tp span{padding:0 20px}.tp span:after{content:"✦";margin-left:40px;color:var(--gold)}.tape:hover .tp div{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
-/* Qué es: versión nueva */
-#queesonstage{padding:46px 0 56px}
-.lead{font-size:17px;max-width:560px;margin:0 auto 34px}
-.sbox{position:relative;overflow:hidden;border-radius:26px;margin:0 auto 44px;padding:44px 12% 52px;background:radial-gradient(ellipse at 50% 0,rgba(255,214,140,.38),transparent 62%),linear-gradient(#150b0b,#0a0505);box-shadow:0 24px 50px rgba(60,20,10,.45);border-top:4px solid var(--gold)}
-.sbox .cl,.sbox .cr{position:absolute;top:0;bottom:0;width:9%;background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 40%,rgba(0,0,0,.4)),repeating-linear-gradient(90deg,#7a0b12 0 12px,#c1121f 12px 26px)}
-.sbox .cl{left:0;box-shadow:6px 0 18px rgba(0,0,0,.6)}.sbox .cr{right:0;box-shadow:-6px 0 18px rgba(0,0,0,.6);transform:scaleX(-1)}
-.sbox:after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;background:linear-gradient(transparent,rgba(193,18,31,.35))}
-.sbox .wc{background:rgba(255,255,255,.07);border-color:rgba(212,168,75,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.sbox .wc small{color:#ffd9b0}.sbox .wc b{color:var(--gold)}.sbox .wc p{color:var(--ivory)}
-.sbox .arch{width:min(320px,70vw)}.sbox .arch:before{inset:-40px}
-.who{position:relative;z-index:1;display:grid;gap:22px;align-items:center;justify-items:center}
-.who .arch{order:-1;margin-bottom:34px}
-.wc{background:rgba(255,255,255,.6);border:1px solid rgba(181,22,30,.22);border-radius:18px;padding:20px 22px;max-width:340px;width:100%}
-.wc small{display:block;font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7a0b12;margin-bottom:6px}
-.wc b{display:block;font:800 24px "Playfair Display",serif;color:#b5161e;margin-bottom:6px}.wc p{margin:0;font-size:15px}
-@media(min-width:860px){.sbox{padding:56px 14% 60px}.sbox .cl,.sbox .cr{width:11%}.who{grid-template-columns:1fr auto 1fr;gap:36px}.who .arch{order:0;margin-bottom:0}}
-.offer h3{font-size:clamp(24px,4vw,32px);color:#b5161e;margin-bottom:18px}
-.oc3{display:grid;gap:14px}@media(min-width:760px){.oc3{grid-template-columns:repeat(3,1fr)}}
-.oc{background:#fffaf0;border-radius:18px;padding:24px 18px;box-shadow:0 10px 26px rgba(60,20,10,.12);transition:transform .3s,box-shadow .3s}
-.oc:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(60,20,10,.2)}
-.oc i{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#b5161e;margin:0 auto 12px}
-.oc svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.oc b{display:block;font:800 20px "Playfair Display",serif;color:#2a1514;margin-bottom:6px}.oc p{margin:0;font-size:14px}
-.ship{margin:20px 0 0}
-@media(max-width:759px){.who{grid-template-columns:1fr 1fr;gap:12px}.who .arch{grid-column:1/-1;margin-bottom:30px}.wc{padding:14px 10px}.wc b{font-size:20px}.wc p{font-size:13px}
-.oc{display:grid;grid-template-columns:54px 1fr;gap:0 14px;text-align:left;align-items:center;padding:14px}.oc i{grid-row:span 2;margin:0}.oc b{margin:0 0 2px;font-size:18px}}
-.stats{margin-top:34px;padding-top:26px;border-top:1px solid rgba(181,22,30,.25)}
 /* Video destacado */
 .fv{display:grid;gap:24px;align-items:center}@media(min-width:800px){.fv{grid-template-columns:auto 1fr;gap:50px;text-align:left}}
 .ph9{position:relative;aspect-ratio:9/16;background:#000;border-radius:22px;overflow:hidden;border:3px solid var(--ln);box-shadow:0 16px 40px rgba(0,0,0,.6)}
@@ -195,21 +168,13 @@ footer .lg img{height:92px;margin:0 auto 4px}.ft{color:var(--gold);letter-spacin
 <div class="cta"><a class="btn" href="#catalogo">Ver catálogo</a><a class="btn o" href="#personalizados">Pedir un personalizado</a></div></div></div>
 
 <div class="tw" aria-hidden="true"><div class="tape"><svg viewBox="0 0 1440 34" preserveAspectRatio="none"><path d="M0 34V18C160 -2 320 -2 480 14S800 34 960 16 1280 0 1440 14V34Z"/></svg><div class="tp"><div id="mq"></div></div></div></div>
-<section class="bg" id="queesonstage"><div class="w">
-<div class="cen rv"><span class="eyebrow"><img data-a="mascaras" alt="">Detrás de On Stage</span><h2 style="margin-bottom:14px">Qué es On Stage</h2>
-<p class="lead">Merch hecho por fans de los musicales, para fans de los musicales. Diseños de tus obras favoritas y personalizados para elencos, talleres y producciones.</p></div>
-<div class="sbox"><i class="cl"></i><i class="cr"></i><div class="who">
-<div class="wc rv"><small>La creadora</small><b>Angy</b><p>Es quien crea On Stage y la cara detrás de cada diseño.</p></div>
-<div class="arch rv"><div class="frame"><img data-a="angy" alt="Angy, creadora de On Stage, mostrando remeras y totebags en el stand"></div><div class="name"><b>Angy</b>Creadora</div><span class="st s1">✦</span><span class="st s2">✦</span></div>
-<div class="wc rv"><small>La socia</small><b>Cecilia</b><p>Mamá de Angy y su socia en el emprendimiento.</p></div></div>
-</div>
-<div class="offer rv"><h3>Qué ofrecemos</h3><div class="oc3">
-<div class="oc"><i><svg viewBox="0 0 24 24"><path d="M8 3L3 6l2 4 3-1v11h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg></i><b>Merch de musicales</b><p>Remeras, buzos y totebags con diseños de tus obras favoritas.</p></div>
-<div class="oc"><i><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></i><b>Tu propio diseño</b><p>Mandanos tu diseño para tu elenco, taller o evento.</p></div>
-<div class="oc"><i><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg></i><b>Pedidos por cantidad</b><p>Precios por cantidad para grupos, talleres y producciones.</p></div></div>
-<p class="ship"><span class="pill">Envíos a todo el país</span></p></div>
-<div class="stats rv"><div><b id="n1">0</b>diseños</div><div><b id="n2">0</b>musicales</div><div><b>3</b>categorías</div></div>
-</div></section>
+<section class="bg" id="queesonstage"><div class="w cen rv">
+<span class="eyebrow"><img data-a="mascaras" alt="">Detrás de On Stage</span><h2>Qué es On Stage</h2>
+<div class="arch"><div class="frame"><img data-a="angy" alt="Angy, creadora de On Stage, mostrando remeras y totebags en el stand"></div><div class="name"><b>Angy</b>Creadora</div><span class="st s1">✦</span><span class="st s2">✦</span></div>
+<p>Merch hecho por fans de los musicales, para fans de los musicales. Remeras, buzos y totebags con diseños de tus obras favoritas, y personalizados para elencos, talleres y producciones.</p>
+<div class="duo"><div><b>Angy</b><small>Creadora</small></div><div><b>Cecilia</b><small>Socia · mamá de Angy</small></div></div>
+<div><span class="pill">Merch de musicales</span><span class="pill">Tu diseño</span><span class="pill">Pedidos por cantidad</span><span class="pill">Envíos a todo el país</span></div>
+<div class="stats"><div><b id="n1">0</b>diseños</div><div><b id="n2">0</b>musicales</div><div><b>3</b>categorías</div></div></div></section>
 
 <section><div class="w fv">
 <div class="ph9 rv"><video id="fv" muted loop playsinline preload="none"></video><button class="snd" aria-label="Activar sonido">🔇</button></div>
