@@ -71,14 +71,7 @@ section{padding:54px 0}h2{font-size:clamp(30px,6vw,46px);margin-bottom:8px}.sub{
 .duo b{display:block;font:800 22px "Playfair Display",serif;color:#b5161e}.duo small{font-size:12px;color:#4a3430}
 .stats{display:flex;gap:10px;justify-content:center;margin:22px 0 0}
 .stats b{display:block;font:800 34px "Playfair Display",serif;color:#b5161e}.stats div{flex:1;max-width:120px;font-size:13px}
-/* Cinta inclinada con borde ondulado */
-.tw{position:relative;z-index:5;overflow:hidden;margin-top:-30px;padding:30px 0 26px}
-.tape{transform:rotate(-1.8deg);width:112%;margin-left:-6%;position:relative}
-.tape svg{display:block;width:100%;height:34px;margin-bottom:-1px}.tape svg path{fill:#c1121f}
-.tp{background:linear-gradient(180deg,#c1121f,#8a0d15);border-bottom:2px solid var(--gold);padding:12px 0;overflow:hidden;box-shadow:0 12px 24px rgba(0,0,0,.45)}
-.tp div{display:flex;width:max-content;animation:mq 45s linear infinite;font:700 15px Poppins,sans-serif;letter-spacing:.06em;white-space:nowrap}
-.tp span{padding:0 20px}.tp span:after{content:"✦";margin-left:40px;color:var(--gold)}.tape:hover .tp div{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
+#queesonstage{border-top:3px solid var(--gold)}
 /* Video destacado */
 .fv{display:grid;gap:24px;align-items:center}@media(min-width:800px){.fv{grid-template-columns:auto 1fr;gap:50px;text-align:left}}
 .ph9{position:relative;aspect-ratio:9/16;background:#000;border-radius:22px;overflow:hidden;border:3px solid var(--ln);box-shadow:0 16px 40px rgba(0,0,0,.6)}
@@ -101,7 +94,7 @@ input,select,textarea{width:100%;background:var(--bg2);color:var(--ivory);border
 .ph{aspect-ratio:4/3;display:grid;place-items:center;position:relative;background:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 14px,transparent 14px 30px),linear-gradient(150deg,#8a0d15,#1b0b0b);font:800 20px/1.1 "Playfair Display",sans-serif;padding:10px;color:var(--ivory)}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cb{padding:10px 8px 14px;display:grid;gap:2px}.cb small{color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.cb strong{font-size:14px;font-weight:600;line-height:1.3}.cb b{font-size:17px;margin-top:4px}
-.more{margin:22px 0 0}.empty{padding:36px 0}.empty .btn{margin-top:12px}
+.more{margin:22px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.empty{padding:36px 0}.empty .btn{margin-top:12px}
 dialog{width:min(480px,94vw);background:var(--bg2);color:var(--ivory);border:1px solid var(--ln);border-radius:18px;padding:0;text-align:center}
 dialog::backdrop{background:rgba(0,0,0,.78)}dialog[open]{animation:ci .3s}.dc{padding:18px;display:grid;gap:12px}
 .x{position:absolute;right:10px;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;cursor:pointer}
@@ -153,6 +146,9 @@ footer .lg img{height:92px;margin:0 auto 4px}.ft{color:var(--gold);letter-spacin
 .up .ar{width:20px;height:20px;animation:bn 1.6s ease-in-out infinite}.up:hover .ar{animation-duration:.6s}@keyframes bn{50%{transform:translateY(-5px)}}
 @media(max-width:560px){nav a:first-child{display:none}nav{gap:14px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cur.a{transform:translateX(-84%)}.cur.b{transform:scaleX(-1) translateX(-84%)}.rv{opacity:1;transform:none}html{scroll-behavior:auto}.stage *,.stage{opacity:1}}
+@keyframes ol2{to{transform:translateX(-102%)}}@keyframes or2{to{transform:scaleX(-1) translateX(-102%)}}
+@media(max-width:700px){.cur.a{animation-name:ol2}.cur.b{animation-name:or2}.stage{padding:0 16px}}
+@media(max-width:700px) and (prefers-reduced-motion:reduce){.cur.a{transform:translateX(-102%)}.cur.b{transform:scaleX(-1) translateX(-102%)}}
 </style>
 </head>
 <body>
@@ -167,7 +163,6 @@ footer .lg img{height:92px;margin:0 auto 4px}.ft{color:var(--gold);letter-spacin
 <p class="l">Merch de tus musicales favoritos: remeras, buzos y totebags. Y personalizados para elencos, talleres y producciones.</p>
 <div class="cta"><a class="btn" href="#catalogo">Ver catálogo</a><a class="btn o" href="#personalizados">Pedir un personalizado</a></div></div></div>
 
-<div class="tw" aria-hidden="true"><div class="tape"><svg viewBox="0 0 1440 34" preserveAspectRatio="none"><path d="M0 34V18C160 -2 320 -2 480 14S800 34 960 16 1280 0 1440 14V34Z"/></svg><div class="tp"><div id="mq"></div></div></div></div>
 <section class="bg" id="queesonstage"><div class="w cen rv">
 <span class="eyebrow"><img data-a="mascaras" alt="">Detrás de On Stage</span><h2>Qué es On Stage</h2>
 <div class="arch"><div class="frame"><img data-a="angy" alt="Angy, creadora de On Stage, mostrando remeras y totebags en el stand"></div><div class="name"><b>Angy</b>Creadora</div><span class="st s1">✦</span><span class="st s2">✦</span></div>
@@ -296,14 +291,14 @@ function render(){
  const r=P.filter(p=>(!st.cat||p.type===st.cat)&&(!st.col||p.col===st.col)&&w.every(x=>p.hay.includes(x)));
  $("#grid").innerHTML=r.slice(0,st.n).map(p=>`<button class="card" data-id="${p.id}">${tile(p)}<div class="cb"><small>${TYPES[p.type].label}</small><strong>${p.name}</strong><b>${fmt(p.price)}</b></div></button>`).join("");
  $("#cnt").textContent=r.length+(r.length===1?" producto":" productos");
- $("#more").innerHTML=r.length>st.n?`<button class="btn o" id="mb">Ver más (${r.length-st.n})</button>`:"";
+ $("#more").innerHTML=(r.length>st.n?`<button class="btn o" id="mb">Ver más (${r.length-st.n})</button>`:"")+(st.n>PAGE?`<button class="btn o" id="ml">Ver menos</button>`:"");
  $("#empty").hidden=r.length>0;
  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===st.cat))}
 const go=()=>{st.n=PAGE;render()};
 $("#q").oninput=e=>{st.q=e.target.value;go()};
 $("#col").onchange=e=>{st.col=e.target.value;go()};
 $("#cats").onclick=e=>{const b=e.target.closest(".chip");if(b){st.cat=b.dataset.k;go()}};
-$("#more").onclick=e=>{if(e.target.closest("#mb")){st.n+=PAGE;render()}};
+$("#more").onclick=e=>{if(e.target.closest("#mb")){st.n+=PAGE;render()}if(e.target.closest("#ml")){st.n=PAGE;render();$("#catalogo").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}};
 $("#clr").onclick=()=>{st={q:"",cat:"",col:"",n:PAGE};$("#q").value="";$("#col").value="";render()};
 $("#grid").onclick=e=>{const c=e.target.closest(".card");if(!c)return;const p=P.find(x=>x.id===c.dataset.id);
  const opts=p.type==="R"?`<label>Calce<select id="o1">${FITS.map(f=>`<option>${f}</option>`).join("")}</select></label>`:p.type==="B"?`<label>Color<select id="o1">${HOODIE_COLORS.map(f=>`<option>${f}</option>`).join("")}</select></label>`:"";
@@ -350,7 +345,7 @@ function initAssets(){
 }
 document.body.addEventListener("click",e=>{const b=e.target.closest(".snd");if(!b)return;const v=b.parentNode.querySelector("video");v.muted=!v.muted;b.textContent=v.muted?"🔇":"🔊";if(!v.muted){document.querySelectorAll("video").forEach(o=>{if(o!==v){o.muted=true;o.parentNode.querySelector(".snd").textContent="🔇"}});v.play().catch(()=>{})}});
 /* Cinta de musicales + contadores */
-const names=Object.keys(CATALOG),ph=["Wear the Show","Merch de musicales","Envíos a todo el país","Diseño personalizado"];$("#mq").innerHTML=[...ph,...names,...ph,...names].map(n=>`<span>${n}</span>`).join("");
+const names=Object.keys(CATALOG),ph=["Wear the Show","Merch de musicales","Envíos a todo el país","Diseño personalizado"];
 const cnt=(el,to)=>{if(reduce){el.textContent=to;return}let s=null;const f=t=>{s=s||t;const p=Math.min((t-s)/1200,1);el.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 let counted=false;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&!counted){counted=true;cnt($("#n1"),P.length);cnt($("#n2"),names.length)}}).observe($("#queesonstage"));
 /* Aparición al scrollear */
